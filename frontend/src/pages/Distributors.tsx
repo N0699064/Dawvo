@@ -56,7 +56,7 @@ export default function Distributors() {
             </div>
           </article>
           <article className="rounded-[28px] border border-neutral-200 overflow-hidden">
-            <div className="aspect-[16/9] bg-neutral-100"><Img src={IMG.visionEurope} alt="Solar panels in Europe" /></div>
+            <div className="aspect-[16/9] bg-neutral-100"><Img src={IMG.visionEurope} alt="Solar-roofed homes and wind turbines in a European village" /></div>
             <div className="p-7 space-y-3">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Europe</p>
               <h3 className="font-display text-2xl font-bold text-ink">Clean energy in every corner of Europe.</h3>

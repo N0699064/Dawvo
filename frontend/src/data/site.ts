@@ -34,7 +34,7 @@ export const IMG = {
   userPhone: '/images/user-phone.jpg',
   mobileFirst: '/images/mobile-first.jpg',
   missionLagos: '/images/mission-lagos.jpg',
-  visionEurope: '/images/vision-europe.jpg',
+  visionEurope: '/images/vision-europe-village.jpg',
   ani: '/images/ani-intelligence.jpg',
   wallbox: '/images/ev-charger-wallbox.jpg',
   smartCharger: '/images/smart-ev-charger.jpg',
