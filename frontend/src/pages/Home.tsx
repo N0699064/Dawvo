@@ -94,7 +94,7 @@ export default function Home() {
       <Section>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           <div className="lg:col-span-6 grid grid-cols-2 gap-4">
-            <div className="rounded-[28px] overflow-hidden aspect-[3/4] bg-neutral-100"><Img src={IMG.communitySolar} alt="A woman holding phones running the Davwo app on a solar farm" /></div>
+            <div className="rounded-[28px] overflow-hidden aspect-[3/4] bg-neutral-100"><Img src={IMG.communitySolar} alt="A shared community solar array beside solar-roofed homes" /></div>
             <div className="rounded-[28px] overflow-hidden aspect-[3/4] bg-neutral-100 mt-10"><Img src={IMG.userPhone} alt="A man using the Davwo app at a café" /></div>
           </div>
           <div className="lg:col-span-6 space-y-5">
