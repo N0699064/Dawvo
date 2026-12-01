@@ -71,7 +71,7 @@ export default function Contact() {
             {sent && <p className="text-sm text-accent-dark" role="status">Your email app should now open with your message. If it doesn’t, email us at {CONTACT.email}.</p>}
           </form>
           <div className="lg:col-span-5 space-y-5">
-            <div className="rounded-[28px] overflow-hidden aspect-[4/3] bg-neutral-100"><Img src={IMG.communitySolar} alt="A woman using the Davwo app on a solar farm" /></div>
+            <div className="rounded-[28px] overflow-hidden aspect-[4/3] bg-neutral-100"><Img src={IMG.communitySolar} alt="A shared community solar array beside solar-roofed homes" /></div>
             <div className="rounded-[28px] bg-forest text-white p-7 space-y-3">
               <h3 className="font-display text-xl font-bold">Already know what you need?</h3>
               <p className="text-sm text-white/75">Browse the marketplace or register as a supplier directly on the Davwo platform.</p>

@@ -30,7 +30,7 @@ export const IMG = {
   solarRooftop: '/images/solar-rooftop.jpg',
   solarPanel: '/images/solar-panel.jpg',
   businessSolar: '/images/business-solar.jpg',
-  communitySolar: '/images/community-solar.jpg',
+  communitySolar: '/images/community-solar-array.jpg',
   userPhone: '/images/user-phone.jpg',
   mobileFirst: '/images/mobile-first.jpg',
   missionLagos: '/images/mission-lagos.jpg',
